@@ -1,0 +1,7 @@
+/vendor/
+/.idea/
+/index.php
+*.zip
+*.log
+.env
+composer.lock
